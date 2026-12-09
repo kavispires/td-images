@@ -1,3 +1,3 @@
-TD Card Images
+TD Images
 
 Anything non `td-*`
